@@ -2,11 +2,11 @@
 export interface Product {
     name: string;
     id: number;
-    category: string;
+    productType: string;
     price: number;
     description: string;
     productImage: string;
-    discountPercentage: number;
+    discountPercentage?: number;
 }
 
 export interface SteamGame extends Product {
@@ -31,5 +31,10 @@ export interface User {
     email: string;
     userName: string;
     permissions: 'admin' | 'user';
+}
+
+export interface Genre {
+    name: string;
+    id: number;
 }
 
